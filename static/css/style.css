@@ -1,0 +1,95 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.navbar {
+    padding: 15px 25px;
+}
+
+.card {
+    border: none;
+    border-radius: 16px;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.btn {
+    border-radius: 8px;
+}
+
+.card img {
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-weight: 600;
+}
+.navbar {
+    background-color: #14b8a6;
+    padding: 16px 30px;
+}
+.btn-success {
+    background-color: #14b8a6;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #0f9f91;
+}
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+}
+body {
+    background-color: #f8fafc;
+    font-family: 'Segoe UI', sans-serif;
+}
+.card,
+.btn,
+.form-control {
+    border-radius: 12px;
+}
+.btn-success {
+    background-color: #0f766e;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #115e59;
+}
+.navbar {
+    background-color: #115e59;
+    padding: 16px 30px;
+}
+.category-card {
+    background-color: white;
+    border-radius: 14px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+    border-top: 4px solid #0f766e;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.category-card {
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.category-card:hover {
+    background-color: #f0fdfa;
+}

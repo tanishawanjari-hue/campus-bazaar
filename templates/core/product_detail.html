@@ -1,0 +1,60 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+
+<div class="row">
+
+    <div class="col-md-6">
+
+        <img src="{{ product.image.url }}"
+             class="img-fluid rounded shadow-sm"
+             style="height: 500px; object-fit: cover;">
+
+    </div>
+
+    <div class="col-md-6">
+
+        <h2 class="font-weight-bold">
+            {{ product.title }}
+        </h2>
+
+        <h3 class="text-success mt-3">
+            ₹{{ product.price }}
+        </h3>
+
+        <p class="mt-4">
+            {{ product.description }}
+        </p>
+
+        <hr>
+
+        <p>
+            <strong>Category:</strong>
+            {{ product.category.name }}
+        </p>
+
+        <p>
+            <strong>Seller:</strong>
+            {{ product.seller.username }}
+        </p>
+
+        <p>
+
+    <strong>Contact:</strong>
+
+    {{ product.contact_number }}
+
+</p>
+
+        <p>
+            <strong>Posted on:</strong>
+            {{ product.created_at }}
+        </p>
+
+        
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,59 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+
+<h2 class="mb-4 font-weight-bold">
+    {{ category.name }}
+</h2>
+
+<div class="row">
+
+    {% for product in products %}
+
+    <div class="col-md-4 mb-4">
+
+        <a href="{% url 'product_detail' product.id %}"
+   class="text-dark text-decoration-none">
+
+<div class="card h-100">
+
+            <img src="{{ product.image.url }}"
+                 class="card-img-top"
+                 style="height: 250px; width: 100%; object-fit: cover;">
+
+            <div class="card-body">
+
+                <h5>
+                    {{ product.title }}
+                </h5>
+
+                <p class="text-muted">
+                    ₹{{ product.price }}
+                </p>
+
+                <p>
+                    {{ product.description|truncatewords:10 }}
+                </p>
+
+            </div>
+
+        </div>
+        </a>
+
+    </div>
+
+    {% empty %}
+
+    <div class="col-12">
+
+        <p>
+            No products available in this category.
+        </p>
+
+    </div>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}
